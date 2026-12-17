@@ -1,0 +1,158 @@
+{
+  "agenda": [
+    {
+      "text": "Inflation britannique, indices PMI, banque centrale de Suède.",
+      "time": "Matin"
+    },
+    {
+      "text": "Ventes au détail américaines (stagnation attendue).",
+      "time": "14 h 30",
+      "at": "2026-12-16T14:30:00+01:00"
+    },
+    {
+      "text": "Production industrielle puis PMI américain.",
+      "time": "15 h 15 et 15 h 45",
+      "at": "2026-12-16T15:15:00+01:00"
+    },
+    {
+      "text": "Lennar et Jabil aujourd’hui. BCE et Banque d’Angleterre jeudi, Banque du Japon vendredi.",
+      "time": "Résultats et suite"
+    }
+  ],
+  "agenda_src": {
+    "src": "Kiplinger, calendrier de la semaine",
+    "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+  },
+  "alerts": [
+    {
+      "text": "Bitcoin, ether, XRP et solana sur 30 jours. Solana sur 7 jours. S&P 500 sur 7 jours.",
+      "title": "Baisses de plus de 5 %"
+    },
+    {
+      "src": "Liste noire AMF",
+      "text": "Adresses e-mail imitant notamment Five Arrows, SwissBorg et Prosper Conseil. Tout rendement garanti doit t’alerter.",
+      "title": "AMF, ajouts du 14/12",
+      "url": "https://www.amf-france.org/en/warnings/blacklists"
+    }
+  ],
+  "asof": "données du 15/12 au soir (Paris)",
+  "crypto_src": {
+    "src": "24/7 Wall St, 15/12 à 23 h 09 (les 7 j diffèrent un peu de CoinGecko)",
+    "url": "https://247wallst.com/investing/cryptocurrency/2026/12/15/bitcoin-has-lost-30-in-a-month-why-have-these-3-altcoins-held-up-better/"
+  },
+  "cryptos": [
+    {
+      "d30": -30.4,
+      "d7": -3.9,
+      "name": "Bitcoin",
+      "note": "La plus forte baisse des quatre. Fonds cotés (ETF) : 289 M$ de sorties le 14/12.",
+      "price": "45 442 $"
+    },
+    {
+      "d30": -23.2,
+      "d7": -1.4,
+      "name": "Ethereum",
+      "note": "ETF : 46,5 M$ de sorties le 14/12.",
+      "price": "1 409 $"
+    },
+    {
+      "d30": -22.7,
+      "d7": -4.6,
+      "name": "XRP",
+      "note": "ETF : 5 M$ de sorties le 14/12.",
+      "price": "0,75 $"
+    },
+    {
+      "d30": -22.7,
+      "d7": -5.8,
+      "name": "Solana",
+      "note": "ETF : 0,5 M$ d’entrées le 14/12.",
+      "price": "56 $"
+    }
+  ],
+  "date_label": "Mercredi 16 décembre",
+  "drop_line": "Ton cadre : avec une chute de 50 %, 1 000 € deviennent 500 €.",
+  "headline": "Tout recule, les cryptos plus fort sur un mois",
+  "lesson": {
+    "answer": 1,
+    "explain": "100 € deviennent 90 €, puis 10 % de 90 € font 9 €, soit 99 €.",
+    "n": 1,
+    "options": [
+      "100 €",
+      "99 €",
+      "101 €"
+    ],
+    "question": "100 € perdent 10 %, puis gagnent 10 %. Combien reste-t-il ?",
+    "text": "Un pourcentage s’applique au montant du moment. Le S&P 500 est passé de 7 257,08 à 6 893,46, soit -5,01 %. Pour revenir au départ, il doit monter de 5,27 %. Après -50 %, il faut +100 %.",
+    "title": "baisse et hausse"
+  },
+  "markets": [
+    {
+      "d1": -1.12,
+      "d7": -2.24,
+      "name": "CAC 40",
+      "price": "8 124,02",
+      "src": "Boursorama, clôture 15/12",
+      "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5"
+    },
+    {
+      "d1": -1.3,
+      "d7": -5.01,
+      "name": "S&P 500",
+      "price": "6 893,46",
+      "src": "Yahoo Finance, clôture 15/12 à 22 h",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    },
+    {
+      "d1": -0.87,
+      "d7": -3.83,
+      "name": "Nasdaq",
+      "price": "23 106,43",
+      "src": "Yahoo Finance, clôture 15/12 à 22 h",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    },
+    {
+      "d1": -2.47,
+      "d7": -4.9,
+      "name": "Bitcoin",
+      "price": "45 282 $",
+      "src": "MarketAlleys 22 h (7 j : CoinGecko 22 h 17)",
+      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15"
+    },
+    {
+      "d1": -1.6,
+      "d7": -2.2,
+      "name": "Ethereum",
+      "price": "1 402 $",
+      "src": "MarketAlleys 22 h (7 j : CoinGecko 22 h 17)",
+      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15"
+    }
+  ],
+  "news": [
+    {
+      "src": "Swingfolio, 15/12",
+      "text": "La Fed a relevé ses taux le 9/12. Le marché estime à 82,7 % la probabilité d’une nouvelle hausse en janvier.",
+      "title": "Taux américains",
+      "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon",
+      "stat": "82,7 %",
+      "stat_label": "de probabilité d’une hausse en janvier"
+    },
+    {
+      "src": "FinanceFeeds, 15/12 à 9 h 57",
+      "text": "339 M$ sont sortis des ETF crypto américains le 14/12, dont 289 M$ sur le bitcoin. Chiffres provisoires.",
+      "title": "Sorties des fonds crypto",
+      "url": "https://financefeeds.com/crypto-etfs-record-339-million-in-outflows-as-bitcoin-falls-below-45000/",
+      "stat": "339 M$",
+      "stat_label": "sortis des ETF crypto le 14/12"
+    },
+    {
+      "src": "24/7 Wall St, 15/12",
+      "text": "Selon 24/7 Wall St, environ 4 milliards $ de positions à crédit ont été liquidées et l’alerte de la NSA sur la cryptographie quantique pèse sur le bitcoin.",
+      "title": "Effet de levier et informatique quantique",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/15/bitcoin-has-lost-30-in-a-month-why-have-these-3-altcoins-held-up-better/",
+      "stat": "4 Md$",
+      "stat_label": "de positions à crédit liquidées (environ)"
+    }
+  ],
+  "summary": "Sur 30 jours, le bitcoin perd environ 30 %, l’ether, le XRP et le solana environ 23 %. Le S&P 500 perd 5 % en 7 jours. Wall Street est fermé à cette heure."
+}
